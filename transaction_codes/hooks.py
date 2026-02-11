@@ -5,6 +5,11 @@ app_description = "Transaction"
 app_email = "dipaliubale74@gmail.com"
 app_license = "mit"
 
+app_include_js = [
+    "/assets/transaction_codes/js/transaction_code_n.js"
+]
+
+
 # Apps
 # ------------------
 
